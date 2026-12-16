@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAF6EF"/>
+      <stop offset="1" stop-color="#F1E4CC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.05" r="0.7">
+      <stop offset="0" stop-color="#F3C169" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F3C169" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(80 86)">
+    <rect width="76" height="76" rx="20" fill="#0E5A48"/>
+    <path d="M38 12L44.5 31.5L64 38L44.5 44.5L38 64L31.5 44.5L12 38L31.5 31.5L38 12Z" fill="#F3C169"/>
+    <circle cx="38" cy="38" r="6.8" fill="#0E5A48"/>
+    <circle cx="38" cy="38" r="2.6" fill="#F3C169"/>
+  </g>
+  <text x="178" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#16241e">Seller<tspan fill="#0E5A48">Scout</tspan></text>
+  <text x="80" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" fill="#16241e">Etsy tools, decoded.</text>
+  <text x="80" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" font-style="italic" fill="#0E5A48">Honest reviews.</text>
+  <text x="80" y="436" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#35473f">Independent reviews, comparisons and guides for Etsy sellers.</text>
+  <text x="80" y="476" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#35473f">Real pricing. Clear picks. No hype.</text>
+  <g transform="translate(80 540)">
+    <rect width="380" height="52" rx="26" fill="#0E5A48"/>
+    <text x="190" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">g-queena.github.io · 2026</text>
+  </g>
+  <text x="1120" y="590" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#64736b">EverBee · eRank · Alura · Printify</text>
+</svg>
