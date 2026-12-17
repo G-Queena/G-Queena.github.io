@@ -1,6 +1,6 @@
 import rss from '@astrojs/rss';
 import { g as getCollection } from '../chunks/_astro_content_Br1ZmdUK.mjs';
-import { S as SITE } from '../chunks/consts_BqLxJa3f.mjs';
+import { S as SITE } from '../chunks/consts_DhnWoJL0.mjs';
 export { renderers } from '../renderers.mjs';
 
 async function GET(context) {
