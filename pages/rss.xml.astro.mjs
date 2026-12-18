@@ -1,5 +1,5 @@
 import rss from '@astrojs/rss';
-import { g as getCollection } from '../chunks/_astro_content_Br1ZmdUK.mjs';
+import { g as getCollection } from '../chunks/_astro_content_Au8uUTUP.mjs';
 import { S as SITE } from '../chunks/consts_DhnWoJL0.mjs';
 export { renderers } from '../renderers.mjs';
 
