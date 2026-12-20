@@ -1,6 +1,6 @@
 import { c as createComponent, r as renderComponent, a as renderTemplate, m as maybeRenderHead, b as addAttribute } from '../chunks/astro/server_B2pECSEg.mjs';
 import 'piccolore';
-import { $ as $$BaseLayout } from '../chunks/BaseLayout_uXbGtq1y.mjs';
+import { $ as $$BaseLayout } from '../chunks/BaseLayout_CVnEsUwF.mjs';
 import { $ as $$Breadcrumbs } from '../chunks/Breadcrumbs_ehulZDmN.mjs';
 import { S as SITE } from '../chunks/consts_DhnWoJL0.mjs';
 export { renderers } from '../renderers.mjs';
